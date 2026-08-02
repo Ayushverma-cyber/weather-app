@@ -2,8 +2,7 @@ import { useState } from 'react';
 
 function App() {
   // API key from OpenWeatherMap
-  const API_KEY = '2fccaef69a55206fcd2ecdbfc6f44470';
-
+  const API_KEY = import.meta.env.VITE_WEATHER_API_KEY;
   // State for city input
   const [city, setCity] = useState('');
 
