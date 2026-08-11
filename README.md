@@ -1,5 +1,9 @@
 # Weather Forecast App
 
+[![Vercel](https://img.shields.io/badge/Live-Vercel-black?logo=vercel)](https://weather-app-weld-sigma-tfi7txf25k.vercel.app/)
+![React](https://img.shields.io/badge/React-20232A?logo=react)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite)
+
 A modern, responsive weather application built with **React** and the **OpenWeatherMap API**. The app allows users to search weather by city or use their current location to view real-time weather conditions and a 5-day forecast.
 
 ---
