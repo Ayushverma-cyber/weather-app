@@ -1,3 +1,5 @@
+![CI](https://github.com/Ayushverma-cyber/WEATHER-APP/actions/workflows/ci.yml/badge.svg)
+
 # Weather Forecast App
 
 [![Vercel](https://img.shields.io/badge/Live-Vercel-black?logo=vercel)](https://weather-app-weld-sigma-tfi7txf25k.vercel.app/)
